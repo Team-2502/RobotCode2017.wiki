@@ -12,7 +12,7 @@ Subsystem Classes should have their name prefixed with 'Subsystem'.
 
 ## Spacing
 There should not be a space between a call and the opening parentheses (e.g. a(), if(), else if(), switch(), etc).  
-Tabs should be converted to 4 spaces, **Never use the Tab Character'.  
+Tabs should be converted to 4 spaces, **Never use the Tab Character**.  
 
 ## Brackets
 **Brackets will be below the line.**
