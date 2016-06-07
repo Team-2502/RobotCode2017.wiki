@@ -2,9 +2,9 @@
 Formatting is an important thing to do to keep all code organized. The Following format is what will be used.
 
 ## Naming Conventions
-`private fields` (instance variables) & `protected variables` should be prefixed with `m\_` and the rest of the name should use camelCase (the first character after the prefix should be lowercase).  
-`static final` variables should be named in all caps split by `\_` (underscore).  
-`public fields`, `method variables`, `static variables` (class variable) and `final variables` (**not static final variables**) should use camelCase and not be prefixed with `m\_`.  
+`private fields` (instance variables) & `protected variables` should be prefixed with `m_` and the rest of the name should use camelCase (the first character after the prefix should be lowercase).  
+`static final` variables should be named in all caps split by `_` (underscore).  
+`public fields`, `method variables`, `static variables` (class variable) and `final variables` (**not static final variables**) should use camelCase and not be prefixed with `m_`.  
 
 Classes should use CamelCase.  
 Command classes should have their name prefixed with `Command`, command groups should have their name prefixed with `CommandG`.  
