@@ -28,3 +28,14 @@ Line folding is optional, generally it is preferred to not have line folding.
 ## OI
 To get the OI Instance use `com.team2502.robot2017.OI.getInstance();`  
 For numbers of any port (Joystick, Button, Sensor, Talon, etc) use `com.team2502.robot2017.RobotMap`.
+
+## Imports
+The import order is:
+
+1. java
+2. javax
+3. org
+4. com
+5. net
+
+Avoid using `static` imports, it causes confusion when trying to read code and trying to identify a method call.
