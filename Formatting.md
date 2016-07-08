@@ -7,8 +7,8 @@ Formatting is an important thing to do to keep all code organized. The Following
 `public fields`, `method variables`, `static variables` (class variable) and `final variables` (**not static final variables**) should use camelCase and not be prefixed with `m_`.  
 
 Classes should use CamelCase.  
-Command classes should have their name prefixed with `Command`, command groups should have their name prefixed with `CommandG`.  
-Subsystem Classes should have their name prefixed with `Subsystem`.  
+Command classes should have their name suffixed with `Command`, command groups should have their name suffixed with `CommandG`.  
+Subsystem Classes should have their name suffixed with `Subsystem`.  
 
 ## Spacing
 There should not be a space between a call and the opening parentheses (e.g. a(), if(), else if(), switch(), etc).  
