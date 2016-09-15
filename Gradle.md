@@ -3,7 +3,7 @@
 
 ## Gradle info
 All Gradle commands are in the format of 'gradlew' on Windows and './gradlew' on Mac. Use the appropiate choice when executing these commands. Run 'gradlew tasks' for information on the possible tasks to run with gradle.  
-To access a directory through the command line on Windows open directory in explorer and 'Shift+Right-Click' and select 'Open command window here.' and on mac run the Application Terminal and cd into the directory.
+To access a directory through the command line on Windows open directory in explorer and 'Shift+Right-Click' and select 'Open command window here.' and on mac run `/Applications/Utilities/Terminal.app` and `cd` into the directory. If you get the error while running `Unsupported major.minor version 52.0` add `-Dorg.gradle.java.home=/Users/%USER%/Library/Java/jdk%JAVA_VERSION%/Contents/Home/` - where %VERSION_NUMBER% is a variable number and %USER% is your username (Student ID), you can also replace /User/%USER%/ with ~/ but absolute paths may be more reliable.
 
 ## Setup
 Clone it using [Github Desktop](https://desktop.github.com/).  
