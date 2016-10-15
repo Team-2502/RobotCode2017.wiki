@@ -1,14 +1,20 @@
 # Formatting
-Formatting is an important thing to do to keep all code organized. The Following format is what will be used.
+Formatting is an important thing to do to keep all code organized. The Following format is what will be used for this years robot.  
+
 
 ## Naming Conventions
-`private fields` (instance variables) & `protected variables` should be prefixed with `m_` and the rest of the name should use camelCase (the first character after the prefix should be lowercase).  
-`static final` variables should be named in all caps split by `_` (underscore).  
-`public fields`, `method variables`, `static variables` (class variable) and `final variables` (**not static final variables**) should use camelCase and not be prefixed with `m_`.  
+CamelCase is a term used to define how to declare variable names, the important part of it are the `c`'s, the denote whether the first character of each word should be uppercase or lowercase, also not other characters like an underscore (`_`).  
+Examples:
+* `CamelCase`: `HelloWorld`
+* `camelCase`: `helloWorld`
+* `camel_case`: `hello_world`
 
-Classes should use CamelCase.  
-Command classes should have their name suffixed with `Command`, command groups should have their name suffixed with `CommandG`.  
-Subsystem Classes should have their name suffixed with `Subsystem`.  
+`public fields`, `private fields` (`member variables`), `method variables`, `static variables` (class variable) and `final variables` (**not static final variables**) should use `camelCase`.  
+`static final` variables should be named in all caps split by `_` (underscore).  
+
+Classes should use `CamelCase`.  
+Command classes (classes that extend `edu.wpi.first.wpilibj.command.Command`) should have their name suffixed with `Command`, command groups (classes that extend `edu.wpi.first.wpilibj.command.CommandGroup`) should have their name suffixed with `CommandG`.  
+Subsystem Classes (classes that extend `edu.wpi.first.wpilibj.command.Subsystem`) should have their name suffixed with `Subsystem`.  
 
 ## Spacing
 There should not be a space between a call and the opening parentheses (e.g. a(), if(), else if(), switch(), etc).  
@@ -26,16 +32,12 @@ Line folding is optional, generally it is preferred to not have line folding.
   * Strings (if you do line wrap remember to close each line and open each line with a `"` and to use the `+` character between them)
 
 ## OI
-To get the OI Instance use `com.team2502.robot2017.OI.getInstance();`  
+OI contains only static variables, reference them with `com.team2502.robot2017.OI.VARIABLE_NAME`  
 For numbers of any port (Joystick, Button, Sensor, Talon, etc) use `com.team2502.robot2017.RobotMap`.
 
 ## Imports
-The import order is:
-
-1. java
-2. javax
-3. org
-4. com
-5. net
-
+The import order isn't important, let your IDE handle it when formatting.  
 Avoid using `static` imports, it causes confusion when trying to read code and trying to identify a method call.
+
+***
+_Formatting standards are subject to change_
