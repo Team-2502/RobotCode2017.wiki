@@ -21,7 +21,18 @@ There should not be a space between a call and the opening parentheses (e.g. a()
 Tabs should be converted to 4 spaces, **Never use the Tab Character**.  
 
 ## Brackets
-**Brackets will be below the line.**
+**Brackets will be below the line.**  
+Line folding is allowed for simple statements.
+```java
+// OK
+if(x) {}
+if(x) { return; }
+new AbstractObject() {};
+
+// NOT OK
+if(x) { ++y; return; }
+new AbstractObject() { void test() {} };
+```
 
 ## Line folding
 Line folding is optional, generally it is preferred to not have line folding.  
@@ -38,6 +49,13 @@ For numbers of any port (Joystick, Button, Sensor, Talon, etc) use `com.team2502
 ## Imports
 The import order isn't important, let your IDE handle it when formatting.  
 Avoid using `static` imports, it causes confusion when trying to read code and trying to identify a method call.
+
+## Other
+If a method overrides a super method annotate it with `@Override`.  
+We will use pre-increment and pre-decrement, e.g. `++i` not `i++` and `--i` not `i--`.  
+Whenever possible ensure type safety.
+Whenever you don't want a variable or method to return `null` annotate it with `@org.jetbrains.annotations.NotNull` and when a variable or method can be null annotate it with `@org.jetbrains.annotations.Nullable`.  
+We use methods not functions, get the name right.  
 
 ***
 _Formatting standards are subject to change_
