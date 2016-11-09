@@ -26,8 +26,10 @@ Line folding is allowed for simple statements.
 ```java
 // OK
 if(x) {}
+if(x) { }
 if(x) { return; }
 new AbstractObject() {};
+new AbstractObject() { };
 
 // NOT OK
 if(x) { ++y; return; }
