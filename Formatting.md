@@ -22,6 +22,18 @@ Tabs should be converted to 4 spaces, **Never use the Tab Character**.
 
 ## Brackets
 **Brackets will be below the line.**  
+```java
+// OK
+if(x)
+{
+   //code
+}
+// NOT OK
+if(x) {
+   //code
+}
+```
+
 Line folding is allowed for simple statements.
 ```java
 // OK
