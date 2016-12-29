@@ -1,5 +1,5 @@
 # Formatting
-Formatting is an important thing to do to keep all code organized. The Following format is what will be used for this years robot.  
+Formatting is an important thing to do to keep all code organized. The following formatting is what will be used for this year's robot.  
 
 
 ## Naming Conventions
@@ -10,7 +10,7 @@ Examples:
 * `camel_case`: `hello_world`
 
 `public fields`, `private fields` (`member variables`), `method variables`, `static variables` (class variable) and `final variables` (**not static final variables**) should use `camelCase`.  
-`static final` variables should be named in all caps split by `_` (underscore).  
+`static final` variables should be named in all caps split by `_` (underscores).  
 
 Classes should use `CamelCase`.  
 Command classes (classes that extend `edu.wpi.first.wpilibj.command.Command`) should have their name suffixed with `Command`, command groups (classes that extend `edu.wpi.first.wpilibj.command.CommandGroup`) should have their name suffixed with `CommandG`.  
@@ -18,7 +18,7 @@ Subsystem Classes (classes that extend `edu.wpi.first.wpilibj.command.Subsystem`
 
 ## Spacing
 There should not be a space between a call and the opening parentheses (e.g. a(), if(), else if(), switch(), etc).  
-Tabs should be converted to 4 spaces, **Never use the Tab Character**.  
+Tabs should be converted to 4 spaces. **Never use the Tab Character.**
 
 ## Brackets
 **Brackets will be below the line.**  
@@ -49,27 +49,27 @@ new AbstractObject() { void test() {} };
 ```
 
 ## Line folding
-Line folding is optional, generally it is preferred to not have line folding.  
+Line folding is optional. Generally, it is preferred to not have line folding.  
 1. Things that might be folded:
   * Arrays (can have their elements in any size grouping)
   * Implements or Extends
   * Parameters
-  * Strings (if you do line wrap remember to close each line and open each line with a `"` and to use the `+` character between them)
+  * Strings (If you do line wrap, remember to close each line and open each line with a `"` and to use the `+` character between the lines.)
 
 ## OI
-OI contains only static variables, reference them with `com.team2502.robot2017.OI.VARIABLE_NAME`  
+OI contains only static variables. Reference them with `com.team2502.robot2017.OI.VARIABLE_NAME`  
 For numbers of any port (Joystick, Button, Sensor, Talon, etc) use `com.team2502.robot2017.RobotMap`.
 
 ## Imports
-The import order isn't important, let your IDE handle it when formatting.  
-Avoid using `static` imports, it causes confusion when trying to read code and trying to identify a method call.
+The import order isn't important. Let your IDE handle it when formatting.  
+Avoid using `static` imports. It causes confusion when trying to read code and trying to identify a method call.
 
 ## Other
-If a method overrides a super method annotate it with `@Override`.  
-We will use pre-increment and pre-decrement, e.g. `++i` not `i++` and `--i` not `i--`.  
-Whenever possible ensure type safety.
-Whenever you don't want a variable or method to return `null` annotate it with `@org.jetbrains.annotations.NotNull` and when a variable or method can be null annotate it with `@org.jetbrains.annotations.Nullable`.  
-We use methods not functions, get the name right.  
+If a method overrides a super method, annotate it with `@Override`.  
+We will use pre-increment and pre-decrement. e.g. `++i` and `--i` instead of `i--` and `i++`.  
+Whenever possible, ensure type safety.
+Whenever you do not want a variable or method to return `null`, annotate it with `@org.jetbrains.annotations.NotNull`. When a variable or method can be null, annotate it with `@org.jetbrains.annotations.Nullable`.  
+We use methods, not functions. Get the name right.
 
 ***
 _Formatting standards are subject to change_
