@@ -16,7 +16,7 @@ To access a directory through the command line on Windows open directory in expl
 
 ## Setup
 Clone this project using [Github Desktop](https://desktop.github.com/).  
-Open the directory from the command line and run 'gradlew eclipse' for the Eclipse environment or 'gradlew idea' for the Intellij Idea environment, to open the eclipse environment open eclipse and import the project, for the Intellij Idea environment open the file called 'RobotCode2017.ipr'.
+Open the directory from the command line and run `gradlew eclipse` for the Eclipse environment or `gradlew idea` for the Intellij Idea environment, to open the eclipse environment open eclipse and import the project, for the Intellij Idea environment open the file called 'RobotCode2017.ipr'.
 
 ## Build
 Open the directory from the command line and run 'gradlew build'
