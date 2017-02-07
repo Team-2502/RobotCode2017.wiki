@@ -5,7 +5,7 @@ A microwave is a metal box that sends microwave radiation through itself. The mi
 # How to use a microwave
 
 ## A Special Note to the Human named Miguel
-We would greatly appreciate it if you used the communal school microwave and set the setting on the popcorn mode instead of the communal robotics team microwave. If your name is not Miguel and/or you are not a human, please, continue reading and educate yourself.
+We would greatly appreciate it if you used the communal school microwave and set the setting on the popcorn mode instead of using the communal robotics team microwave. If your name is not Miguel and/or you are not a human, please, continue reading and educate yourself.
 
 ## Step 1: Prepare
 
