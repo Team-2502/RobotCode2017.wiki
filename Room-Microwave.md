@@ -19,6 +19,9 @@ Most microwaves have a mechanism to temporarily open the box so that material ma
 
 1. A handle on a face of the microwave that reveals a door when pulled
 
+After activating the mechanism, you may insert the object.
+**ProTip: If you put your object on a "plate" or "bowl", the microwave's owner will be happy as it will not have to be cleaned as often.**
+
 ## Step 3: Activate
 
 Many microwaves have another mechanism that allows the user to specify a certain amount of time. Since this mechanism may vary from microwave to microwave, please consult your microwave manufacturer on how to input time into the microwave. The most common method of inputting time into a microwave is a keypad of Hindu-Arabic numerals located near the box-opening mechanism. Once you have specified the amount of time that you would like to microwave the object, close the box and activate the microwave. This is most often done by pressing a start button. Sometimes, a microwave will automatically activate if a time has been specified after the door has been closed. Do not worry, this is not a problem with your microwave. Microwave manufacturers implemented it so that lazy Americans would not have to press as many buttons when operating their microwave. 
