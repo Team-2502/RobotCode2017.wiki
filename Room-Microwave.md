@@ -4,8 +4,8 @@ A microwave is a metal box that sends microwave radiation through itself. The mi
 
 # How to use a microwave
 
-## Miguel 
-Just use the south commons microwave and set it popcorn. Everyone else just keep reading and educate yourself. 
+# Miguel!!!!
+Just use the south commons microwave and set it to popcorn. Everyone else just keep reading and educate yourself. 
 
 ## Step 1: Prepare
 
