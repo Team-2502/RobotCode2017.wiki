@@ -21,7 +21,7 @@ Most microwaves have a mechanism to temporarily open the box so that material ma
 
 After activating the mechanism, you may insert the object.
 
-**ProTip: If you put your object on a "plate" or "bowl", the microwave's owner will be happy as it will not have to be cleaned as often.**
+**ProTip: If you put your object on a "plate" or "bowl", the microwave's owner will be happy as the microwave will remain clean for a longer period of time.**
 
 ## Step 3: Activate
 
