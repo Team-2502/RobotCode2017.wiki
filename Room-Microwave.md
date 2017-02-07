@@ -20,6 +20,7 @@ Most microwaves have a mechanism to temporarily open the box so that material ma
 1. A handle on a face of the microwave that reveals a door when pulled
 
 After activating the mechanism, you may insert the object.
+
 **ProTip: If you put your object on a "plate" or "bowl", the microwave's owner will be happy as it will not have to be cleaned as often.**
 
 ## Step 3: Activate
