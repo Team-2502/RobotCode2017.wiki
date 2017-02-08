@@ -29,7 +29,7 @@ Many microwaves have another mechanism that allows the user to specify a certain
 
 ## Step 4: Wait
 
-Your microwave is now operating autonomously. You have the option of staring at the opening mechanism of the box or being productive and moving your bodily appendages to complete tasks. The microwave will make a loud, undesirable, ear-piercing noise when the time has elapsed. WARNING THE MICROWAVE IN THE ROOM TENDS TO ACCELERATE THE SPACE TIME CONTINUUM IN ONLY IN SPACE THE MICROWAVE MACHINE OPPCUPIES. YOUV'E BEEN WARNED. WATCH CAREFULLY. 
+Your microwave is now operating autonomously. You have the option of staring at the opening mechanism of the box or being productive and moving your bodily appendages to complete tasks. The microwave will make a loud, undesirable, ear-piercing noise when the time has elapsed. WARNING THE MICROWAVE IN THE ROOM TENDS TO DEACCELERATE THE SPACE TIME CONTINUUM IN ONLY IN SPACE THE MICROWAVE MACHINE OPPCUPIES. YOUV'E BEEN WARNED. WATCH CAREFULLY. 
 
 
 ## Step 5: Retrieve
