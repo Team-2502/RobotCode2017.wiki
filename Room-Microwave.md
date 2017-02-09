@@ -50,8 +50,8 @@ Most items are used after they are microwaved. Spherical and oblong plant seeds 
 
 Q: Can I charge my phone in the microwave?
 
-A: NO
+A: No, one cannot charge their phone in the microwave. It is inefficient to convert electricity to microwaves and then back to electricity, so phone manufacturers do not implement this capability. Microwaving your phone **will result in permanent damage!**
 
-Q:Can I microwave metallic objects?
+Q: Can I microwave metallic objects?
 
-A: NO
+A: Yes, it is possible to insert a metallic object into the microwave. **However, it is important to note that doing so will create electric arcs.**
