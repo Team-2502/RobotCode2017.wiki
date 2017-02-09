@@ -49,7 +49,10 @@ Most items are used after they are microwaved. Spherical and oblong plant seeds 
 #FAQ
 
 Q: Can I charge my phone in the microwave?
+
 A: NO
 
+
 Q:Can I microwave metallic objects?
+
 A: NO
