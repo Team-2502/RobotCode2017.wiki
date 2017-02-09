@@ -40,6 +40,12 @@ After the time has elapsed, you may operate the opening mechanism of the box and
 
 Most items are used after they are microwaved. Spherical and oblong plant seeds are often microwaved while submerged in water in order to soften them for human consumption. Dried grain products are often microwaved while submerged in water because an alternate source of energy cannot be found. Occasionally, an item that has been microwaved will not be used, but any recording of the item being microwaved will be shared and used to increase numbers in various locations.
 
+# WARNING:
+
+# MICROWAVES CAN BE DANGEROUS.
+# DO NOT LEAVE YOUR MICROWAVE UNATTENDED!
+# IF YOU HAVE NEW (OR A LACK OF) SENSORY INPUT THAT INDICATES THE PREMATURE STERILIZATION OR TEXTURE ALTERATION OF THE OBJECT, DISENGAGE THE MICROWAVE, OPEN THE BOX, AND RETRIEVE YOUR ITEM
+
 #FAQ
 
 Q: Can I charge my phone in the microwave?
@@ -47,9 +53,3 @@ A: NO
 
 Q:Can I microwave metallic objects?
 A: NO
-
-# WARNING:
-
-# MICROWAVES CAN BE DANGEROUS.
-# DO NOT LEAVE YOUR MICROWAVE UNATTENDED!
-# IF YOU HAVE NEW (OR A LACK OF) SENSORY INPUT THAT INDICATES THE PREMATURE STERILIZATION OR TEXTURE ALTERATION OF THE OBJECT, DISENGAGE THE MICROWAVE, OPEN THE BOX, AND RETRIEVE YOUR ITEM
