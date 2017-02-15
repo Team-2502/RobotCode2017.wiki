@@ -54,4 +54,4 @@ A: No, one cannot charge their phone in the microwave. It is inefficient to conv
 
 Q: Can I microwave metallic objects?
 
-A: Yes, it is possible to insert a metallic object into the microwave. **However, it is important to note that doing so will create electric arcs, and possibly a loud noise and toxic gas resulting from a mushroom cloudf, so be sure to be wearing appropriate hearing protection and lung protection.**
+A: Yes, it is possible to insert a metallic object into the microwave. **However, it is important to note that doing so will create electric arcs, and possibly a loud noise and toxic gas resulting from a mushroom cloud, so be sure to be wearing appropriate hearing protection and lung protection.**
