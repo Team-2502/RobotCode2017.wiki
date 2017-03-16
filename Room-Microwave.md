@@ -40,6 +40,19 @@ After the time has elapsed, you may operate the opening mechanism of the box and
 
 Most items are used after they are microwaved. Spherical and oblong plant seeds are often microwaved while submerged in water in order to soften them for human consumption. Dried grain products are often microwaved while submerged in water because an alternate source of energy cannot be found. Occasionally, an item that has been microwaved will not be used, but any recording of the item being microwaved will be shared and used to increase numbers in various locations.
 
+# A Very Special Note About "Microwave Pancakes"
+
+A very special type of disease causes the desire to manufacture and consume the abominations often referred to as "microwave pancakes". The only way to prevent attaining this disease is to consume food at regular intervals. This disease is not contagious, but will afflict groups of people if they have been together for a long time. This disease is called "hunger". If someone attains "hunger", they are called "hungry", not to be confused with a person from the European country of Hungary, called "Hungarian"\(not to be confused with Donald Trump, otherwise known as a "humanitarian"\(not to be confused with a person who eats animals for money, a "veterinarian")). To cure the disease known as "hunger", victims must consume food such that they may attain nutrients from them. However, while the build room has many materials such as "PVC", "2-part Epoxy", "Polycarb", and "Tap fluid", it is currently unknown if these materials are safe for human consumption. Smart build children(referred to "buildren") understand that the safety of these materials is questionable at best, and will eat materials guaranteed for human consumption. The most readily available material is pancake mix. 
+
+## Making microwave pancakes
+
+Pancake mix comes in a powdery form and is undesirable to eat as-is. In addition, eating pancake mix raw may be harmful to the respiratory system as pancake mix particles may be inhaled and cause blockages. To make the mix cohere, buildren will add water to the mix. However, this form is still undesirable to eat, as it is a cold, wet slurry of grain products. Because of this, buildren will microwave the slurry. Experienced buildren will microwave the slurry for 2-10 minutes. Inexperienced buildren will hear the advice from their superiors, think "maybe it will be better if we microwave it for longer", and proceed to microwave the slurry for upwards of 15 minutes. ~~This is actually a correct conjecture, and will result in the fluffiest pancakes on earth~~ **Microwaving the slurry for over 15 minutes will result in the pancakes igniting, creating a smell worse than that of burnt popcorn and a color change**.
+
+# How to surveil using a microwave
+
+***CLASSIFIED INFORMATION***
+
+
 # WARNING:
 
 # MICROWAVES CAN BE DANGEROUS.
