@@ -1,3 +1,4 @@
+# [Please use updated wiki!](https://github.com/Team-2502/UpdatedRobotCode2017/wiki)
 # Java
 We develop our code in java, to be able to do this on our macs we need java 1.8, this page will explain how to manually install JDK 1.8 onto a mac with restricted access.
 
