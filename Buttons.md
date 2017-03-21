@@ -1,4 +1,5 @@
- # CREATING BUTTONS
+# [Please use updated wiki!](https://github.com/Team-2502/UpdatedRobotCode2017/wiki) 
+# CREATING BUTTONS
 
 
  One type of button is a joystick button which is any button on a joystick. You create one by telling it which joystick it's on and which button   number it is.
