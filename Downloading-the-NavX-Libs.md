@@ -1,3 +1,4 @@
+# [Please use updated wiki!](https://github.com/Team-2502/UpdatedRobotCode2017/wiki)
 # How to install the NavX libraries to your computer
 
 So you want to work with the NavX stuff.
