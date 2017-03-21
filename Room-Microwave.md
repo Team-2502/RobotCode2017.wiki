@@ -1,3 +1,4 @@
+# [Please use updated wiki!](https://github.com/Team-2502/UpdatedRobotCode2017/wiki)
 # What is a Microwave
 
 A microwave is a metal box that sends microwave radiation through itself. The microwaves will get absorbed by any water molecules inside the box and turned into thermal energy. This effect makes it possible to heat objects made for human consumption in a manner that makes them safer to eat by killing microorganisms or more desirable to eat by altering the texture
