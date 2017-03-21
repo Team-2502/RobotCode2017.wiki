@@ -1,3 +1,4 @@
+# [Please use updated wiki!](https://github.com/Team-2502/UpdatedRobotCode2017/wiki)
 # Formatting
 Formatting is an important thing to do to keep all code organized. The following formatting is what will be used for this year's robot.  
 
