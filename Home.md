@@ -1,1 +1,1 @@
-Welcome to the RobotCode2017 wiki!
+# [Please use updated wiki!](https://github.com/Team-2502/TeamWiki/wiki)
